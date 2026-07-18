@@ -1,0 +1,6 @@
+{
+  "name": "Tradutor de Documentos",
+  "description": "Aplicativo para tradução de textos e formatação profissional de arquivos Word (.docx), com suporte para baixar o script Python Streamlit correspondente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
